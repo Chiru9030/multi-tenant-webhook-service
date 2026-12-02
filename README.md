@@ -1,6 +1,8 @@
 # ⚡ Relay: Multi-Tenant Webhook & Event Delivery Engine
 
 [![Go Version](https://img.shields.io/badge/Go-1.26%2B-00ADD8?style=flat&logo=go)](https://golang.org)
+[![Docker](https://img.shields.io/badge/Docker-Non--Root_UID_10001-2496ED?logo=docker&logoColor=white)](Dockerfile)
+[![Kubernetes](https://img.shields.io/badge/Kubernetes-Hardened-326CE5?logo=kubernetes&logoColor=white)](k8s/deployment.yaml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Build Status](https://img.shields.io/badge/tests-passing-brightgreen)](https://github.com/Chiru9030/multi-tenant-webhook-service)
 [![Concurrency](https://img.shields.io/badge/concurrency--safe-verified%20with%20--race-success)](https://golang.org)
@@ -8,6 +10,14 @@
 **Relay** is a high-throughput, multi-tenant webhook and event delivery engine inspired by **Stripe Webhooks** and **Svix**. Built from scratch in Go, Relay allows multi-tenant platforms to register webhook destinations, ingest asynchronous business events with strict idempotency, sign outbound payloads with HMAC-SHA256, and dispatch millions of webhooks with bounded concurrency, exponential backoff, and dead-letter queue (DLQ) recovery.
 
 Includes an **embedded real-time delivery dashboard & 1-click replay UI** compiled directly into the binary via `embed.FS`.
+
+---
+
+## Live Demo & Screenshot
+
+![Relay Engine Live Demo](docs/demo.gif)
+
+![Relay Engine Dashboard](docs/screenshot.png)
 
 ---
 
